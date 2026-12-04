@@ -4,7 +4,6 @@
 # Reglas para todos los robots (Google, Bing, Yahoo, Yandex, DuckDuckGo, etc.)
 User-agent: *
 Allow: /
-Disallow: /assets/js/
 Disallow: /assets/images/temp/
 
 # Ubicación del sitemap para todos los buscadores
