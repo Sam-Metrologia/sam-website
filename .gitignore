@@ -12,3 +12,32 @@ Thumbs.db
 # Temporary files
 *.tmp
 ~*
+
+# ── Archivos internos: se quedan en el computador, no se publican en el sitio ──
+# Guías y notas de trabajo (README.md sí se publica)
+*.md
+!README.md
+
+# Borradores y respaldos
+index-backup.html
+preview-favicons.html
+email-campaign-template.html
+email-servicios-completos.html
+email-template-servicios-completos.txt
+social-media-post-*.html
+
+# Herramientas de pruebas
+node_modules/
+coverage/
+tests/
+package.json
+package-lock.json
+.pytest_cache/
+
+# Material comercial aún sin publicar (quitar la línea si se quiere publicar)
+brochure.html
+brochure-aliados.html
+presentacion-empresa.html
+presentacion-plataforma.html
+guia-rapida.html
+manual-plataforma.html

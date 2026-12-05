@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Programa de Alianzas | SAM Metrología</title>
-    <meta name="description" content="Únete al programa de aliados de SAM Metrología. Si prestas servicios metrológicos en Colombia, potencia tu oferta con nuestra plataforma. Tres modelos de colaboración disponibles.">
+    <meta name="description" content="Programa de aliados de SAM Metrología: gana 15% recomendando o 30% a 40% revendiendo nuestra plataforma de gestión metrológica, y 10% por los servicios que nos traigas. Condiciones claras y pago mensual.">
     <meta name="keywords" content="alianzas metrología Colombia, revendedor software metrológico, partner metrología, programa aliados SAM">
     <meta name="robots" content="index, follow">
 
@@ -20,7 +20,7 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="Programa de Alianzas | SAM Metrología">
-    <meta property="og:description" content="Si prestas servicios metrológicos en Colombia, potencia tu oferta con la plataforma SAM. Tres modelos de colaboración disponibles.">
+    <meta property="og:description" content="Gana 15% recomendando o 30% a 40% revendiendo la plataforma de gestión metrológica de SAM.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sammetrologia.com/alianzas.html">
     <meta property="og:image" content="https://sammetrologia.com/assets/images/logo.png">
@@ -262,6 +262,68 @@
             color: #1E40AF;
             line-height: 1.6;
         }
+        .modelo-ganancia {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #059669;
+            margin-bottom: 0.6rem;
+            line-height: 1.2;
+        }
+        .modelo-ganancia small {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .ejemplo-ganancia {
+            max-width: 760px;
+            margin: 3rem auto 0 auto;
+            background: #fff;
+            border-radius: 14px;
+            padding: 2rem;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+        }
+        .ejemplo-ganancia h3 {
+            color: #0A2463;
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+        .ejemplo-ganancia table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+        .ejemplo-ganancia th, .ejemplo-ganancia td {
+            text-align: left;
+            padding: 0.75rem;
+            border-bottom: 1px solid #E5E7EB;
+            color: #374151;
+        }
+        .ejemplo-ganancia th { color: #6B7280; font-weight: 600; }
+        .ejemplo-ganancia p {
+            font-size: 0.85rem;
+            color: #6B7280;
+            margin: 1rem 0 0 0;
+        }
+        .faq-aliados details {
+            border-bottom: 1px solid #E5E7EB;
+            padding: 1rem 0;
+        }
+        .faq-aliados summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: #0A2463;
+            font-size: 1.02rem;
+        }
+        .faq-aliados details p {
+            color: #4B5563;
+            line-height: 1.7;
+            margin: 0.75rem 0 0 0;
+        }
+        @media (max-width: 768px) {
+            .alianzas-hero .btn-secondary { margin-left: 0 !important; margin-top: 0.75rem; }
+        }
         @media (max-width: 768px) {
             .alianzas-hero h1 { font-size: 1.9rem; }
             .alianzas-form-wrapper { grid-template-columns: 1fr; gap: 2rem; }
@@ -301,118 +363,148 @@
     <section class="alianzas-hero">
         <div class="container" style="position: relative; z-index: 1;">
             <div class="badge-alianza">Programa de Aliados</div>
-            <h1>Crezcamos juntos<br>en <span>metrología</span></h1>
-            <p>Si tu empresa presta servicios metrológicos en Colombia, SAM puede ser la herramienta que potencia tu operación y diferencia tu oferta. Sin competir — complementándonos.</p>
+            <h1>Gana recomendando o revendiendo<br>las soluciones de <span>SAM</span></h1>
+            <p>Si trabajas con empresas que tienen equipos de medición, puedes ganar un ingreso mensual ofreciéndoles nuestra plataforma y nuestros servicios de metrología. Tú eliges cuánto te involucras.</p>
             <a href="#formulario-alianza" class="btn btn-primary" style="font-size: 1rem; padding: 0.85rem 2.2rem;">Quiero ser aliado</a>
+            <a href="#modelos" class="btn btn-secondary" style="font-size: 1rem; padding: 0.85rem 2.2rem; margin-left: 0.5rem;">Ver cuánto puedo ganar</a>
         </div>
     </section>
 
-    <!-- Por qué aliarse -->
+    <!-- Para quién es -->
     <section style="padding: 80px 0; background: #fff;">
         <div class="container">
-            <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
-                <h2 style="font-size: 2.1rem; font-weight: 800; color: #0A2463; margin-bottom: 0.75rem;">¿Por qué aliarse con SAM?</h2>
-                <p style="color: #6B7280; font-size: 1.05rem; line-height: 1.7;">Las empresas de servicios metrológicos en Colombia gestionan decenas de clientes con Excel y archivos físicos. SAM resuelve ese problema — y tú puedes ofrecerlo como parte de tu servicio.</p>
+            <div style="text-align: center; max-width: 700px; margin: 0 auto 1rem auto;">
+                <h2 style="font-size: 2.1rem; font-weight: 800; color: #0A2463; margin-bottom: 0.75rem;">¿Eres un buen aliado?</h2>
+                <p style="color: #6B7280; font-size: 1.05rem; line-height: 1.7;">Si ya atiendes a empresas que calibran, verifican o mantienen equipos de medición, tus clientes necesitan lo que hace SAM.</p>
             </div>
 
             <div class="beneficios-grid">
                 <div class="beneficio-item">
-                    <div class="beneficio-icono">📈</div>
-                    <div class="beneficio-titulo">Amplía tu oferta</div>
-                    <p class="beneficio-desc">Agrega una capa digital a tu servicio técnico sin desarrollar software propio. Tus clientes obtienen más valor, tú obtienes más diferenciación.</p>
-                </div>
-                <div class="beneficio-item">
-                    <div class="beneficio-icono">🔒</div>
-                    <div class="beneficio-titulo">Sin conflicto de interés</div>
-                    <p class="beneficio-desc">SAM no presta servicios técnicos en campo. Tú haces la calibración y el trabajo físico — nosotros ponemos la plataforma digital. Roles complementarios, no competitivos.</p>
-                </div>
-                <div class="beneficio-item">
-                    <div class="beneficio-icono">💰</div>
-                    <div class="beneficio-titulo">Genera ingresos adicionales</div>
-                    <p class="beneficio-desc">Dependiendo del modelo de alianza, recibes una comisión por cada cliente activo o accedes a la plataforma con condiciones especiales para reventas.</p>
-                </div>
-                <div class="beneficio-item">
-                    <div class="beneficio-icono">🤝</div>
-                    <div class="beneficio-titulo">Apoyo técnico y comercial</div>
-                    <p class="beneficio-desc">Te capacitamos en la plataforma, te damos materiales de presentación y acompañamos las primeras demostraciones con tus clientes.</p>
+                    <div class="beneficio-icono">🔬</div>
+                    <div class="beneficio-titulo">Laboratorios de calibración</div>
+                    <p class="beneficio-desc">SAM no calibra equipos. Tú calibras y nosotros ayudamos a tus clientes a gestionar vencimientos, certificados y confirmación metrológica.</p>
                 </div>
                 <div class="beneficio-item">
                     <div class="beneficio-icono">📋</div>
-                    <div class="beneficio-titulo">Tus clientes mejor atendidos</div>
-                    <p class="beneficio-desc">Con SAM, tus clientes tienen visibilidad total de sus equipos, vencimientos y documentación. Menos urgencias, menos llamadas de pánico — mejor relación.</p>
+                    <div class="beneficio-titulo">Consultores y asesores</div>
+                    <p class="beneficio-desc">Recomienda la plataforma o nuestros servicios de acreditación ISO/IEC 17020 y gestión documental a las empresas que ya asesoras.</p>
                 </div>
                 <div class="beneficio-item">
-                    <div class="beneficio-icono">🇨🇴</div>
-                    <div class="beneficio-titulo">Hecho para Colombia</div>
-                    <p class="beneficio-desc">SAM está diseñado para el contexto normativo colombiano: ONAC, ISO 17020, requisitos RETIE. No es un software genérico adaptado — es específico para este mercado.</p>
+                    <div class="beneficio-icono">⚖️</div>
+                    <div class="beneficio-titulo">Distribuidores de equipos</div>
+                    <p class="beneficio-desc">Quien compra un equipo de medición necesita controlarlo. Ofrece SAM junto con el equipo y gana por cada cliente activo.</p>
                 </div>
+                <div class="beneficio-item">
+                    <div class="beneficio-icono">🏢</div>
+                    <div class="beneficio-titulo">Organismos y empresas con muchos clientes</div>
+                    <p class="beneficio-desc">Incluye la plataforma en tu oferta y gana entre 30% y 40% de margen por cada cliente activo.</p>
+                </div>
+            </div>
+
+            <div style="max-width: 760px; margin: 2.5rem auto 0 auto; background: #F0FDF4; border-left: 4px solid #059669; border-radius: 0 10px 10px 0; padding: 1.25rem 1.5rem; color: #065F46; line-height: 1.6;">
+                <strong>Si tienes laboratorio, también te enviamos trabajo.</strong> Los laboratorios aliados entran en nuestra red de logística de calibración, con la que conectamos a nuestros clientes con laboratorios.
             </div>
         </div>
     </section>
 
     <!-- Modelos de alianza -->
-    <section style="padding: 80px 0; background: #F9FAFB;">
+    <section id="modelos" style="padding: 80px 0; background: #F9FAFB;">
         <div class="container">
             <div style="text-align: center; max-width: 650px; margin: 0 auto 1rem auto;">
-                <h2 style="font-size: 2.1rem; font-weight: 800; color: #0A2463; margin-bottom: 0.75rem;">Tres modelos de colaboración</h2>
-                <p style="color: #6B7280; font-size: 1.05rem; line-height: 1.7;">Elige el que mejor se adapta a tu modelo de negocio. Los detalles y condiciones económicas los discutimos en privado.</p>
+                <h2 style="font-size: 2.1rem; font-weight: 800; color: #0A2463; margin-bottom: 0.75rem;">Dos formas de aliarte</h2>
+                <p style="color: #6B7280; font-size: 1.05rem; line-height: 1.7;">Puedes empezar recomendando y pasar a revender cuando quieras. En cualquier modelo ganas además el 10% de los primeros 3 meses de cada cliente de servicios (asesoría, acreditación o gestión documental) que nos traigas.</p>
             </div>
 
-            <div class="modelos-grid">
+            <div class="modelos-grid" style="max-width: 820px; margin-left: auto; margin-right: auto;">
 
-                <!-- Modelo 1: Referido -->
+                <!-- Modelo 1: Recomienda -->
                 <div class="modelo-card verde">
                     <div class="modelo-numero">Modelo 01</div>
-                    <div class="modelo-titulo">Referido con Comisión</div>
-                    <p class="modelo-subtitulo">La forma más simple de empezar. Nos envías clientes interesados y recibes una comisión por cada uno que se active.</p>
+                    <div class="modelo-titulo">Recomienda</div>
+                    <div class="modelo-ganancia">15% <small>mensual durante 12 meses</small></div>
+                    <p class="modelo-subtitulo">Nos pasas el contacto. SAM vende, factura y da el soporte.</p>
                     <ul class="modelo-lista">
-                        <li>Sin inversión inicial de tu parte</li>
-                        <li>Comisión durante el primer año de cada cliente referido</li>
+                        <li>Sin requisitos ni inversión</li>
+                        <li>Ganas el 15% de lo que pague cada cliente durante sus primeros 12 meses</li>
                         <li>El cliente paga directamente a SAM</li>
-                        <li>Tú te enfocas en el servicio técnico</li>
-                        <li>Proceso simple: un mensaje es suficiente para empezar</li>
+                        <li>Sin exclusividad: puedes seguir con tus otros servicios</li>
                     </ul>
                     <div class="modelo-ideal">
-                        <strong>Ideal para:</strong> Empresas que quieren explorar la alianza sin compromisos grandes. Laboratorios y consultores independientes.
+                        <strong>Ideal para:</strong> técnicos, consultores y laboratorios que quieren un ingreso extra sin vender.
                     </div>
                 </div>
 
-                <!-- Modelo 2: Revendedor -->
+                <!-- Modelo 2: Revende -->
                 <div class="modelo-card destacado">
                     <div class="tag-recomendado">Más popular</div>
                     <div class="modelo-numero">Modelo 02</div>
-                    <div class="modelo-titulo">Revendedor</div>
-                    <p class="modelo-subtitulo">Accedes a SAM con condiciones especiales y lo incluyes dentro de tu oferta de servicios. Tú defines cómo lo presentas a tus clientes.</p>
+                    <div class="modelo-titulo">Revende</div>
+                    <div class="modelo-ganancia">30% <small>de margen mientras el cliente siga activo · 40% desde 10 clientes activos</small></div>
+                    <p class="modelo-subtitulo">Vendes la plataforma a tus clientes y les facturas tú. SAM te factura cada mes a ti, con el precio de aliado.</p>
                     <ul class="modelo-lista">
-                        <li>Precio de acceso con descuento para aliados</li>
-                        <li>Puedes incluirlo dentro de tu paquete de servicio</li>
-                        <li>Tus clientes no necesitan negociar directamente con SAM</li>
-                        <li>Tú controlas la relación comercial con tu cliente</li>
-                        <li>Capacitación incluida para tu equipo</li>
-                        <li>Materiales de presentación personalizados</li>
+                        <li>Precio de aliado: 30% por debajo del precio público (40% desde 10 clientes activos)</li>
+                        <li>Tú decides a qué precio le vendes a tu cliente</li>
+                        <li>Nos pides la cuenta de cada cliente y la habilitamos</li>
+                        <li>Capacitamos a tu equipo para que atienda a tus clientes, o los atendemos nosotros</li>
+                        <li>Cada cliente puede poner su propio logo en sus formatos y reportes PDF</li>
+                        <li>Requisito: mínimo 3 clientes activos al año</li>
                     </ul>
                     <div class="modelo-ideal">
-                        <strong>Ideal para:</strong> Empresas de aseguramiento metrológico con cartera de clientes activos que quieren agregar la capa digital a su servicio.
+                        <strong>Ideal para:</strong> laboratorios de calibración, empresas de servicios metrológicos y distribuidores de equipos con clientes activos.
                     </div>
                 </div>
 
-                <!-- Modelo 3: Marca blanca -->
-                <div class="modelo-card">
-                    <div class="modelo-numero">Modelo 03</div>
-                    <div class="modelo-titulo">Integración Personalizada</div>
-                    <p class="modelo-subtitulo">Para aliados con alto volumen. Exploramos integraciones o adaptaciones de la plataforma que se ajusten a tu operación específica.</p>
-                    <ul class="modelo-lista">
-                        <li>Evaluación conjunta de necesidades técnicas</li>
-                        <li>Posibilidad de flujos de trabajo adaptados</li>
-                        <li>Soporte prioritario para tu operación</li>
-                        <li>Condiciones comerciales según volumen</li>
-                        <li>Acuerdo de confidencialidad desde el primer día</li>
-                    </ul>
-                    <div class="modelo-ideal">
-                        <strong>Ideal para:</strong> Empresas grandes con decenas de clientes activos que necesitan una solución más integrada a su operación actual.
-                    </div>
-                </div>
 
+            </div>
+
+            <!-- Ejemplo -->
+            <div class="ejemplo-ganancia">
+                <h3>Ejemplo: ¿cuánto puedes ganar?</h3>
+                <table>
+                    <thead>
+                        <tr><th>Si consigues 5 clientes en plan Estándar ($200.000/mes + IVA)</th><th>Ganas al mes</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Recomienda (15%)</td><td><strong>$150.000</strong> durante 12 meses</td></tr>
+                        <tr><td>Revende (30%)</td><td><strong>$300.000</strong> mientras sigan activos</td></tr>
+                    </tbody>
+                </table>
+                <p>Con 10 o más clientes activos, Revende pasa a 40%. Valores en pesos colombianos. Las comisiones se calculan sobre el precio sin IVA de los <a href="precios.html">precios públicos</a> actuales.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section style="padding: 80px 0; background: #fff;">
+        <div class="container" style="max-width: 820px;">
+            <div style="text-align: center; margin: 0 auto 2.5rem auto;">
+                <h2 style="font-size: 2.1rem; font-weight: 800; color: #0A2463; margin-bottom: 0.75rem;">Preguntas frecuentes de aliados</h2>
+            </div>
+            <div class="faq-aliados">
+                <details>
+                    <summary>¿Cuándo y cómo me pagan?</summary>
+                    <p>Cada mes, antes del día 10 del mes siguiente a que tu cliente nos pague. Nos envías una cuenta de cobro o factura y te transferimos.</p>
+                </details>
+                <details>
+                    <summary>¿Cómo registro a un cliente que recomiendo?</summary>
+                    <p>Antes de que el cliente pida su prueba gratis, envíanos su nombre y empresa por el formulario o a comercial@sammetrologia.com. El registro queda a tu nombre durante 90 días.</p>
+                </details>
+                <details>
+                    <summary>¿Qué pasa si el cliente cancela?</summary>
+                    <p>La comisión se detiene desde el mes en que el cliente deja de pagar. Lo ya pagado no se devuelve.</p>
+                </details>
+                <details>
+                    <summary>¿Puedo empezar con un modelo y cambiar después?</summary>
+                    <p>Sí. La mayoría empieza recomendando y pasa a revender cuando tiene varios clientes.</p>
+                </details>
+                <details>
+                    <summary>¿Hay exclusividad por región?</summary>
+                    <p>Por ahora no damos exclusividad territorial. Puedes trabajar en cualquier parte de Colombia.</p>
+                </details>
+                <details>
+                    <summary>¿Necesito saber de metrología o de la plataforma?</summary>
+                    <p>No para recomendar. Para revender te capacitamos y te damos material de ventas.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -435,29 +527,29 @@
                     <div class="proceso-paso">
                         <div class="paso-numero">1</div>
                         <div class="paso-texto">
-                            <strong>Nos cuentas de tu empresa</strong>
-                            <span>Qué servicios prestas, cuántos clientes tienes, cómo operas hoy.</span>
+                            <strong>Llenas el formulario (hoy)</strong>
+                            <span>Qué servicios prestas, cuántos clientes tienes y qué modelo te interesa.</span>
                         </div>
                     </div>
                     <div class="proceso-paso">
                         <div class="paso-numero">2</div>
                         <div class="paso-texto">
-                            <strong>Demo de la plataforma</strong>
-                            <span>Te mostramos SAM en acción con casos reales de clientes similares a los tuyos.</span>
+                            <strong>Reunión de 20 minutos (esta semana)</strong>
+                            <span>Te mostramos la plataforma y los servicios, y resolvemos tus dudas.</span>
                         </div>
                     </div>
                     <div class="proceso-paso">
                         <div class="paso-numero">3</div>
                         <div class="paso-texto">
-                            <strong>Definimos el modelo</strong>
-                            <span>Según tu operación, te recomendamos cuál de los tres modelos encaja mejor.</span>
+                            <strong>Firmamos el acuerdo (en una semana)</strong>
+                            <span>Un acuerdo simple con el modelo, los porcentajes y la forma de pago.</span>
                         </div>
                     </div>
                     <div class="proceso-paso">
                         <div class="paso-numero">4</div>
                         <div class="paso-texto">
-                            <strong>Acuerdo y arranque</strong>
-                            <span>Formalizamos en un acuerdo simple y empezamos. Sin burocracia innecesaria.</span>
+                            <strong>Registras tu primer cliente</strong>
+                            <span>Te damos acceso de prueba y material para presentar SAM.</span>
                         </div>
                     </div>
 
@@ -499,9 +591,8 @@
                             <label for="modelo">Modelo de alianza de interés</label>
                             <select id="modelo" name="modelo">
                                 <option value="">No lo tengo claro aún</option>
-                                <option value="Referido con Comisión">Referido con Comisión</option>
-                                <option value="Revendedor">Revendedor</option>
-                                <option value="Integración Personalizada">Integración Personalizada</option>
+                                <option value="Recomienda (15%)">Recomienda (15%)</option>
+                                <option value="Revende (30–40%)">Revende (30–40%)</option>
                             </select>
                         </div>
                         <div class="form-group">
