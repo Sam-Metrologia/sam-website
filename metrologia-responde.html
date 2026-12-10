@@ -59,7 +59,7 @@
                 "name": "¿Qué son los intervalos de calibración y cómo se determinan?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "El intervalo de calibración es el período entre calibraciones sucesivas de un instrumento. Según ILAC G-24:2022, existen cuatro métodos para determinarlo: tiempo calendario, tiempo de uso, gráfico de control y verificación automática. La selección del método depende del riesgo asociado al uso del equipo y la estabilidad histórica del instrumento."
+                    "text": "El intervalo de calibración es el período entre calibraciones sucesivas de un instrumento. Según ILAC G-24:2022, existen cinco métodos para revisarlo: ajuste automático o escalera, gráfico de control, tiempo en uso, comprobación en servicio (caja negra) y otros enfoques estadísticos. La selección del método depende del riesgo asociado al uso del equipo y la estabilidad histórica del instrumento."
                 }
             }
         ]
@@ -292,6 +292,10 @@
             transition: transform .3s;
             margin-top: 4px;
         }
+        .faq-video { margin: 1.4rem 0 1rem; }
+        .faq-video .fv-label { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #C5A572; margin-bottom: .6rem; }
+        .faq-video .fv-cta { display: inline-block; margin-top: .9rem; background: #0A2463; color: #fff; padding: .7rem 1.4rem; border-radius: 10px; font-weight: 700; text-decoration: none; }
+        .faq-video .fv-cta:hover { background: #1E40AF; }
         .faq-card.open .faq-arrow { transform: rotate(180deg); }
 
         .faq-a {
@@ -505,6 +509,11 @@
                         <div class="highlight-box">
                             <p><strong>Punto clave:</strong> La confirmación metrológica NO es lo mismo que la calibración. La calibración determina la desviación del equipo; la confirmación metrológica decide si esa desviación es aceptable para el uso específico. Un equipo puede estar calibrado y aun así no ser apto para confirmación metrológica.</p>
                         </div>
+                        <div class="faq-video">
+                            <p class="fv-label">Así se hace en SAM · video de 43 s</p>
+                            <div class="yt-lite" data-id="TPWIS3rwwFA" data-title="Confirmación metrológica paso a paso"></div>
+                            <a href="contacto.html" class="fv-cta">Agenda una demostración</a>
+                        </div>
                         <a href="plataforma.html" class="sam-link">→ SAM genera automáticamente el documento de confirmación metrológica con reglas de decisión ILAC G8</a>
                     </div>
                 </div>
@@ -557,7 +566,12 @@
                         <div class="highlight-box">
                             <p><strong>Error frecuente:</strong> Usar el mismo intervalo para todos los equipos (típicamente "1 año") sin análisis técnico. Esto incumple el requisito 6.4.10 de ISO/IEC 17025:2017 y puede ser objeto de no conformidad en auditorías ONAC.</p>
                         </div>
-                        <a href="plataforma.html" class="sam-link">→ SAM calcula y justifica intervalos de calibración con los 4 métodos ILAC G-24:2022</a>
+                        <div class="faq-video">
+                            <p class="fv-label">Así se hace en SAM · video de 1 min</p>
+                            <div class="yt-lite" data-id="dIn6k5Baza4" data-title="Intervalos de calibración: los 5 métodos explicados"></div>
+                            <a href="contacto.html" class="fv-cta">Agenda una demostración</a>
+                        </div>
+                        <a href="plataforma.html" class="sam-link">→ SAM te da 5 formas de calcular el intervalo: 3 métodos de ILAC G-24:2022, un predictivo multifactorial basado en ellos y el manual</a>
                     </div>
                 </div>
 
@@ -582,6 +596,11 @@
                         </ul>
                         <div class="highlight-box">
                             <p><strong>¿Con qué frecuencia hacerlas?</strong> Depende del riesgo asociado al uso del equipo, la frecuencia de uso y la estabilidad histórica. No hay una frecuencia universal; debe estar justificada técnicamente.</p>
+                        </div>
+                        <div class="faq-video">
+                            <p class="fv-label">Así se hace en SAM · video de 49 s</p>
+                            <div class="yt-lite" data-id="REVEm3kSiKw" data-title="Comprobaciones intermedias sin papel"></div>
+                            <a href="contacto.html" class="fv-cta">Agenda una demostración</a>
                         </div>
                         <a href="plataforma.html" class="sam-link">→ SAM registra y evalúa comprobaciones intermedias con criterios de conformidad automáticos</a>
                     </div>
@@ -792,6 +811,7 @@
     </a>
 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/video-lite.js"></script>
     <script>
         function toggleFaq(el) {
             const card = el.closest('.faq-card');
